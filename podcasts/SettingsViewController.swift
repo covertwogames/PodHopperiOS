@@ -64,7 +64,7 @@ class SettingsViewController: PCViewController, UITableViewDataSource, UITableVi
             case .privacy:
                 return (L10n.settingsPrivacy, UIImage(named: "privacy"))
             case .syncAccountToCar:
-                return ("Sync Account to Car or Watch", UIImage(systemName: "car"))
+                return ("Sync Account to Another Device", UIImage(systemName: "car"))
             case .signedInDevices:
                 return (PodHopperDevicesCopy.title, UIImage(systemName: "laptopcomputer.and.iphone"))
             case .deleteAccount:
@@ -205,7 +205,7 @@ class SettingsViewController: PCViewController, UITableViewDataSource, UITableVi
             navigationController?.pushViewController(controller, animated: true)
         case .syncAccountToCar:
             let controller = ThemedHostingController(rootView: PodHopperCarSyncView())
-            controller.title = "Sync Account to Car or Watch"
+            controller.title = "Sync Account to Another Device"
             navigationController?.pushViewController(controller, animated: true)
         case .signedInDevices:
             // PodHopper: every device signed in to the account, with Sign out for each.

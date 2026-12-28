@@ -36,7 +36,7 @@ public final class PodHopperDevices {
     /// One sign-in on the account, as shown on the "Signed-in devices" screen.
     public struct Device: Identifiable, Equatable {
         public let sessionId: String
-        /// "phone", "tablet", "car", "watch", "other", or "unknown" for an older app version.
+        /// "phone", "tablet", "car", "watch", "tv", "other", or "unknown" for an older app version.
         public let type: String
         public let model: String
         public let appVersion: String

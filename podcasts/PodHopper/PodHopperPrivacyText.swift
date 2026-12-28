@@ -8,7 +8,7 @@ import Foundation
 /// [text](address) for the few links. `PodHopperPrivacyView` shows it.
 enum PodHopperPrivacyText {
     static let title = "PodHopper Privacy Policy"
-    static let lastUpdated = "November 17, 2026"
+    static let lastUpdated = "December 27, 2026"
 
     enum Block {
         case paragraph(String)
@@ -22,7 +22,7 @@ enum PodHopperPrivacyText {
 
     /// The opening paragraphs, before the first numbered section.
     static let intro: [String] = [
-        "This policy explains what information PodHopper handles, why, and the choices you have. PodHopper is made by Cover Two Strategies LLC, doing business as Cover Two Games (\"we\", \"us\" or \"our\"). The policy covers the PodHopper apps for phones, tablets, watches and vehicles, our website at podhopper.app, and the sync service behind them."
+        "This policy explains what information PodHopper handles, why, and the choices you have. PodHopper is made by Cover Two Strategies LLC, doing business as Cover Two Games (\"we\", \"us\" or \"our\"). The policy covers the PodHopper apps for phones, tablets, watches, TVs and vehicles, our website at podhopper.app, and the sync service behind them."
     ]
 
     static let sections: [Section] = [
@@ -52,9 +52,9 @@ enum PodHopperPrivacyText {
                 .bullet("your progress in each episode you have played: which episode and podcast it is, how far in you are, how long it is, whether you have finished it, and when that last changed; and"),
                 .bullet("your Up Next queue: the episodes in it, with their titles and addresses."),
                 .paragraph("Your progress and your queue also carry a random id and the model name of the device that last changed them, which is how sync works out which device is newest."),
-                .paragraph("**Your signed-in devices.** For each device signed in to your account we store what kind of device it is (phone, tablet, car or watch), its model, the app version, when it signed in and when it was last active, and a random id the app made for that install. Our sign-in provider also records the IP address and the app and system version used each time a device signs in or renews its sign-in. We use this to show you your list of signed-in devices, to let you sign a device out, and to protect accounts from misuse. Devices running an older version of the app report less."),
+                .paragraph("**Your signed-in devices.** For each device signed in to your account we store what kind of device it is (phone, tablet, car, watch or TV), its model, the app version, when it signed in and when it was last active, and a random id the app made for that install. Our sign-in provider also records the IP address and the app and system version used each time a device signs in or renews its sign-in. We use this to show you your list of signed-in devices, to let you sign a device out, and to protect accounts from misuse. Devices running an older version of the app report less."),
                 .paragraph("When you sign a device out from that list, we keep that install's random id, with nothing else attached to it, so the device can find out it was removed and clear what it stored."),
-                .paragraph("**Codes for signing in a car or watch.** A car or watch signs in by showing a short code that you enter on your phone. We store the code, the model name of the device that asked for it, and when it expires. A code stops working after ten minutes."),
+                .paragraph("**Codes for signing in a car, watch or TV.** A car, watch or TV signs in by showing a short code that you enter on your phone. We store the code, the model name of the device that asked for it, and when it expires. A code stops working after ten minutes."),
                 .paragraph("**Your agreement to our Terms.** The version of the Terms of Service you agreed to, when you agreed, the kind of device and app version you were using, and how you agreed, for example by ticking the box when you created your account."),
                 .paragraph("**Diagnostic logs, only if you send one.** The apps keep an activity log on your device to help find problems. It never leaves your device without your say-so. If you choose the option in the app to share or upload logs, that log is sent to us. It can include the podcasts and episodes you played, playback and sync activity, error messages, and technical details such as your device model, system version and app version. It is stored privately under your account and used only to investigate problems."),
                 .paragraph("**Messages you send us.** If you email us, we keep your message and address so we can reply and keep a record."),
@@ -86,7 +86,7 @@ enum PodHopperPrivacyText {
                 .paragraph("**Podcast publishers.** PodHopper does not make or host podcasts. When you follow, refresh, stream or download a podcast, or load its artwork, your device connects directly to that podcast's publisher and to the hosting, measurement and advertising companies it uses. As with any internet connection, they receive your IP address, the name and version of the app, and what was requested. Many use this to count downloads or to choose which ads to insert. This happens whether or not you have an account. We do not control it, and it is covered by their policies, not this one. Some publishers still serve their feeds or audio over connections that are not encrypted."),
                 .paragraph("**The podcast directory.** Search and the top charts come from Apple's public podcast directory. When you search, your search words are sent to Apple. When you browse the charts, your region is. Apple also receives your IP address, as with any connection. We do not attach your PodHopper account to these requests."),
                 .paragraph("**Casting.** If you cast from a phone or tablet to another device, Google's Cast service is used, and Google handles that connection under its own policy."),
-                .paragraph("**App stores, device makers and networks.** The store you got PodHopper from, the maker of your phone, watch or vehicle, and your mobile network handle installs, updates and connections under their own policies. If you have chosen on your device to share diagnostics with them, they may show us combined statistics, such as how often the app crashed. Those reports do not identify you."),
+                .paragraph("**App stores, device makers and networks.** The store you got PodHopper from, the maker of your phone, watch, TV or vehicle, and your mobile network handle installs, updates and connections under their own policies. If you have chosen on your device to share diagnostics with them, they may show us combined statistics, such as how often the app crashed. Those reports do not identify you."),
                 .paragraph("**When the law requires it.** We may disclose information if we are legally required to, or where it is needed to protect the rights, safety or property of our users, the public or ourselves."),
                 .paragraph("**If PodHopper changes hands.** If the service is taken over by another company, your information may pass to it. It would remain covered by this policy unless you are told otherwise and given a choice."),
                 .paragraph("We do not sell your information, and we do not share it with advertisers or data brokers.")
@@ -103,7 +103,7 @@ enum PodHopperPrivacyText {
             blocks: [
                 .bullet("**Your account, what you sync, your device list and your Terms record:** until you delete your account."),
                 .bullet("**A sign-in:** until that device signs out or is signed out. We may also end sign-ins that have not been used for 60 days or longer."),
-                .bullet("**Codes for a car or watch:** they stop working after ten minutes."),
+                .bullet("**Codes for a car, watch or TV:** they stop working after ten minutes."),
                 .bullet("**Diagnostic logs:** only as long as we need them to look into the problem. You can ask us to delete yours at any time."),
                 .bullet("**Messages you send us:** as long as needed to deal with your request and keep a record of it."),
                 .paragraph("Routine backups kept by our hosting provider can hold a copy for a short time longer.")
@@ -114,7 +114,7 @@ enum PodHopperPrivacyText {
             blocks: [
                 .paragraph("**Deleting your account.** You can delete your account at any time in the app's settings or at [covertwogames.com/podhopperdeleteaccount.html](https://covertwogames.com/podhopperdeleteaccount.html). Deleting it permanently removes your account, what you sync, your list of signed-in devices and your Terms record from our servers."),
                 .paragraph("Diagnostic logs you sent us are stored separately. Tell us when you delete your account, or at any other time, and we will delete those too."),
-                .paragraph("What is stored on your own devices stays there until you clear it or remove the app. A car or watch clears what it stored when it is signed out."),
+                .paragraph("What is stored on your own devices stays there until you clear it or remove the app. A car, watch or TV clears what it stored when it is signed out."),
                 .paragraph("**Other choices.** You can use PodHopper without an account. You can sign any device out of your account from the list of signed-in devices. You never have to send a diagnostic log. You can export your subscriptions from the app at any time.")
             ]
         ),

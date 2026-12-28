@@ -271,7 +271,7 @@ enum PodHopperDevicesCopy {
     static let signOut = "Sign out"
     static let signOutOthers = "Sign out of all other devices"
     static let cancel = "Cancel"
-    static let confirmOne = "Sign this device out of your PodHopper account? A car or watch clears the podcasts stored on it. A phone or tablet does too when it is signed out from here."
+    static let confirmOne = "Sign this device out of your PodHopper account? A car, watch or TV clears the podcasts stored on it. A phone or tablet does too when it is signed out from here."
     static let confirmOthers = "Sign every other device out of your PodHopper account? Each one clears the podcasts stored on it and has to sign in again. This device stays signed in."
     static let working = "Signing out..."
     static let doneOne = "That device has been signed out."
@@ -292,6 +292,8 @@ enum PodHopperDevicesCopy {
             kind = "Car"
         case "watch":
             kind = "Watch"
+        case "tv":
+            kind = "TV"
         case "unknown":
             kind = "Unknown device"
         default:
